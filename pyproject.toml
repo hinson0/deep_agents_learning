@@ -1,0 +1,10 @@
+[project]
+name = "deep-agents-learning"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "deepagents>=0.5.6",
+    "langchain-openai>=1.2.1",
+]
